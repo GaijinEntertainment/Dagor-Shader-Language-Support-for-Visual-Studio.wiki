@@ -19,6 +19,11 @@ The extension uses the [Language Server Protocol](https://microsoft.github.io/la
 
 While the [syntax highlight](https://github.com/GaijinEntertainment/Dagor-Shader-Language-Server/wiki/4.0-%7C-Syntax-highlight), and the [declarative language features](https://github.com/GaijinEntertainment/Dagor-Shader-Language-Server/wiki/4.1-%7C-Declarative-language-features) are part of the client, those files are shared between the different clients, therefore stored in the language server's repository.
 
+## TODO
+
+* Make settings work with the extension, like in **VS Code**. [Here](https://learn.microsoft.com/en-us/visualstudio/extensibility/adding-an-lsp-extension?view=vs-2022) is a guide how to do it, but I couldn't make it work. For me, even the [sample](https://github.com/Microsoft/VSSDK-Extensibility-Samples/tree/master/LanguageServerProtocol) couldn't work (the settings part).
+* Add snippets, like in **VS Code**. I could make it work, with some predefined languages, like **JavaScript**, or **C#**, but not with **DSHL**.
+
 ## Reporting bugs
 
 If you find a bug, create an issue, but please give me as much information as possible. If it's not obvious, what's the cause of the problem, please include the extension's version, **Visual Studio**'s version, the operating system, create screenshots or videos, or anything that might be helpful.
@@ -29,3 +34,4 @@ If you find a bug, create an issue, but please give me as much information as po
 * [DirectX Shader Compiler Wiki](https://github.com/microsoft/DirectXShaderCompiler/wiki)
 * [DirectX Specs](https://microsoft.github.io/DirectX-Specs/)
 * [Visual Studio documentation: Language Server Protocol](https://learn.microsoft.com/en-us/visualstudio/extensibility/language-server-protocol?view=vs-2022)
+* [GitHub: Visual Studio Extensibility Samples](https://github.com/microsoft/VSSDK-Extensibility-Samples)
